@@ -445,6 +445,9 @@
     <ClInclude Include="Network\mASyncTcpListener.h">
       <Filter>Network</Filter>
     </ClInclude>
+    <ClInclude Include="General\mTCHARMINI.h">
+      <Filter>General</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="General\mOptionParser.cpp">
@@ -833,6 +836,9 @@
     </ClCompile>
     <ClCompile Include="Network\mASyncTcpListener.cpp">
       <Filter>Network</Filter>
+    </ClCompile>
+    <ClCompile Include="General\mTCHARMINI.cpp">
+      <Filter>General</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>

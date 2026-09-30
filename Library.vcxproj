@@ -19,6 +19,7 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="General\mTCHARMINI.h" />
     <ClInclude Include="Network\mASyncTcpListener.h" />
     <ClInclude Include="Network\mASyncTcpSocket.h" />
     <ClInclude Include="Crypto\mSCNDEF.h" />
@@ -155,6 +156,7 @@
     <ClInclude Include="Type\mProperty.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="General\mTCHARMINI.cpp" />
     <ClCompile Include="Network\mASyncTcpListener.cpp" />
     <ClCompile Include="Network\mASyncTcpSocket.cpp">
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
